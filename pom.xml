@@ -59,7 +59,7 @@
 		<deployment.disabled>false</deployment.disabled>
 		<sources.disabled>false</sources.disabled>
 
-		<wicket.version>8.9.0</wicket.version>
+		<wicket.version>8.20.0</wicket.version>
 		<inmethod.grid.version>8.9.0</inmethod.grid.version>
 		<jetty.version>9.4.2.v20170220</jetty.version>
 		<htmllexer.version>2.1</htmllexer.version>
